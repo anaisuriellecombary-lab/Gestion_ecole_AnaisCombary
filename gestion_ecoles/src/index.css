@@ -1,0 +1,20 @@
+.sidebar-link {
+  color: #333;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.sidebar-link:hover {
+  background-color: #f5f5f5;
+  color: #000;
+}
+
+.active-link {
+  background-color: #e9f2ff;
+  color: #131416;
+  font-weight: 500;
+}
+
+.section-title:hover {
+  color: #000;
+}
